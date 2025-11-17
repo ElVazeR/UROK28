@@ -1,0 +1,2 @@
+C:\Users\KushenyaevID\Downloads\HWSQL2-master\HWSQL2-master\obj\Debug\HWSQL2.csproj.AssemblyReference.cache
+C:\Users\KushenyaevID\Downloads\HWSQL2-master\HWSQL2-master\obj\Debug\HWSQL2.csproj.CoreCompileInputs.cache
